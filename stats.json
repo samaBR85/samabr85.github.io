@@ -1,7 +1,7 @@
 {
   "DSEdge-Studio": {
     "stars": 1,
-    "downloads": 12
+    "downloads": 13
   },
   "Valendo-TeleprompterApp": {
     "stars": 0,
@@ -9,11 +9,11 @@
   },
   "BeatMarker-PremierePlugin": {
     "stars": 17,
-    "downloads": 5706
+    "downloads": 5714
   },
   "BeatMarker-AEPlugin": {
     "stars": 5,
-    "downloads": 3177
+    "downloads": 3178
   },
   "MonoStereoToggle": {
     "stars": 2,
@@ -21,7 +21,7 @@
   },
   "Gen6CTRPFrameworkOverhauled": {
     "stars": 21,
-    "downloads": 3415
+    "downloads": 3423
   },
   "OcarinaCTRComposer": {
     "stars": 10,
@@ -33,10 +33,10 @@
   },
   "3DSnickerStream": {
     "stars": 13,
-    "downloads": 683
+    "downloads": 686
   },
   "1clicktransfer": {
     "stars": 1,
-    "downloads": 31
+    "downloads": 32
   }
 }
