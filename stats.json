@@ -9,11 +9,11 @@
   },
   "BeatMarker-PremierePlugin": {
     "stars": 17,
-    "downloads": 5714
+    "downloads": 5724
   },
   "BeatMarker-AEPlugin": {
     "stars": 5,
-    "downloads": 3178
+    "downloads": 3180
   },
   "MonoStereoToggle": {
     "stars": 2,
@@ -25,7 +25,7 @@
   },
   "OcarinaCTRComposer": {
     "stars": 10,
-    "downloads": 1004
+    "downloads": 1008
   },
   "CTRComposer": {
     "stars": 3,
@@ -37,6 +37,6 @@
   },
   "1clicktransfer": {
     "stars": 1,
-    "downloads": 32
+    "downloads": 34
   }
 }
